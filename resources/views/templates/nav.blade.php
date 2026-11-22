@@ -259,7 +259,7 @@
                     </a>
                   </li>
                   <li class="nav-item">
-                    <a href="./widgets/cards.html" class="nav-link">
+                    <a href="{{ url('products') }}" class="nav-link">
                       <i class="nav-icon bi bi-circle"></i>
                       <p>Products</p>
                     </a>
